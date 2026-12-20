@@ -291,6 +291,10 @@
   img {
     max-width: 220px;
     border-radius: 50%;
+    // Force a circle for non-square photos: trim equally from top and bottom
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
 
     @include breakpoint($large) {
       padding: 5px;
