@@ -180,6 +180,7 @@ include:
   - _pages
   - files
 exclude:
+  - templates
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
